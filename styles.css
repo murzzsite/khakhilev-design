@@ -233,6 +233,24 @@ ul { margin: 0; padding: 0; list-style: none; }
 .adv h3 { font-size: 20px; }
 .adv p { font-size: 14.5px; margin-bottom: 0; }
 
+/* TEAM */
+.team-section { padding: 88px 0; }
+.team {
+  display: grid;
+  grid-template-columns: .55fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.team__photo {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  aspect-ratio: 3 / 4;
+  max-width: 340px;
+}
+.team__photo img { width: 100%; height: 100%; object-fit: cover; }
+.team__text h2 { font-size: clamp(26px, 3vw, 36px); }
+
 /* SERVICES */
 .services { padding: 96px 0; }
 .services-grid {
@@ -508,6 +526,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 @media (max-width: 900px) {
   .hero__inner { grid-template-columns: 1fr; }
+  .team { grid-template-columns: 1fr; text-align: center; }
+  .team__photo { margin: 0 auto; }
   .hero__stats { gap: 24px; }
   .adv-grid, .services-grid, .objects-grid { grid-template-columns: repeat(2, 1fr); }
   .steps { grid-template-columns: repeat(2, 1fr); }
