@@ -78,6 +78,25 @@
     }
   });
 
+  // Hero interiors slider (auto-shuffle)
+  const sliderEl = document.getElementById('heroSlider');
+  if (sliderEl) {
+    const slides = [...sliderEl.querySelectorAll('.hero-slider__slide')];
+    if (slides.length > 1 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      let order = slides.map((_, i) => i);
+      for (let i = order.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [order[i], order[j]] = [order[j], order[i]];
+      }
+      let pos = 0;
+      setInterval(() => {
+        slides[order[pos]].classList.remove('is-active');
+        pos = (pos + 1) % order.length;
+        slides[order[pos]].classList.add('is-active');
+      }, 4200);
+    }
+  }
+
   // Smooth scroll
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
