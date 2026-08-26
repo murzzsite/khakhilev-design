@@ -471,8 +471,8 @@ ul { margin: 0; padding: 0; list-style: none; }
   padding-bottom: 48px;
   border-bottom: 1px solid rgba(255,255,255,.15);
 }
-.logo--footer { color: #fff; }
-.logo--footer .logo__suffix { color: rgba(241,236,226,.75); }
+.footer a.logo--footer { color: #fff; font-size: 22px; }
+.logo--footer .logo__suffix { color: rgba(241,236,226,.75); font-size: 15px; }
 .footer__brand p { color: rgba(241,236,226,.75); font-size: 14px; margin-top: 14px; max-width: 280px; }
 .footer h4 { font-family: 'Manrope', sans-serif; font-size: 14px; text-transform: uppercase; letter-spacing: .05em; color: rgba(241,236,226,.6); margin-bottom: 16px; }
 .footer ul { display: flex; flex-direction: column; gap: 10px; }
