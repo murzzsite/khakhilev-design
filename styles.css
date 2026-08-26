@@ -344,10 +344,8 @@ ul { margin: 0; padding: 0; list-style: none; }
   border-radius: var(--radius);
   overflow: hidden;
 }
-.object__media { height: 180px; }
-.object__media--a { background: linear-gradient(135deg, #ede3d0, #cdb98c); }
-.object__media--b { background: linear-gradient(135deg, #f1ece2, #ddceac); }
-.object__media--c { background: linear-gradient(135deg, #e3dcce, #b9ab8c); }
+.object__media { height: 220px; overflow: hidden; background: var(--bg-alt); }
+.object__media img { width: 100%; height: 100%; object-fit: cover; }
 .object h3, .object p { padding-left: 24px; padding-right: 24px; }
 .object h3 { margin-top: 22px; font-size: 20px; }
 .object p { font-size: 14.5px; margin-bottom: 24px; }
@@ -410,6 +408,9 @@ ul { margin: 0; padding: 0; list-style: none; }
   min-height: 320px;
 }
 
+.video-reviews-link { text-align: center; padding-top: 32px; }
+.video-reviews-link .btn svg { flex-shrink: 0; }
+
 /* DIRECT CONTACT CARD */
 .direct-card {
   max-width: 420px;
@@ -471,6 +472,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   border-bottom: 1px solid rgba(255,255,255,.15);
 }
 .logo--footer { color: #fff; }
+.logo--footer .logo__suffix { color: rgba(241,236,226,.75); }
 .footer__brand p { color: rgba(241,236,226,.75); font-size: 14px; margin-top: 14px; max-width: 280px; }
 .footer h4 { font-family: 'Manrope', sans-serif; font-size: 14px; text-transform: uppercase; letter-spacing: .05em; color: rgba(241,236,226,.6); margin-bottom: 16px; }
 .footer ul { display: flex; flex-direction: column; gap: 10px; }
@@ -540,7 +542,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   .header__inner { gap: 12px; }
   .header__actions { gap: 10px; }
   .logo { font-size: 19px; }
-  .logo__suffix { display: none; }
+  .header .logo__suffix { display: none; }
   .adv-grid, .services-grid, .objects-grid, .steps { grid-template-columns: 1fr; }
   .hero { padding: 56px 0 64px; }
   .footer__inner { grid-template-columns: 1fr; }
